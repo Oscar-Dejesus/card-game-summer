@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dt7sogjdqh5lr"]
+
+[ext_resource type="Script" uid="uid://xv2cl4ikju5k" path="res://enemies/enemy.gd" id="1_xkw1x"]
+[ext_resource type="Texture2D" uid="uid://cttpdb2bw6pxt" path="res://icon.svg" id="2_43lb5"]
+
+[node name="Enemy" type="CharacterBody2D"]
+script = ExtResource("1_xkw1x")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_43lb5")

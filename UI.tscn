@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://c3c8cxir3lg51"]
+
+[ext_resource type="PackedScene" uid="uid://bowhwxy3hmehv" path="res://Cards/Card.tscn" id="1_b3bc3"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer2" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_left = 476.0
+offset_top = 398.0
+offset_right = 676.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+
+[node name="Card" parent="CenterContainer2" instance=ExtResource("1_b3bc3")]
+layout_mode = 2
